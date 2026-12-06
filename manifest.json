@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/Loyalsoldier/clash-rules",
-  "upstream_commit": "498dd40083252d6a1bdb683a7b73e1f074ffc28b",
+  "upstream_commit": "c2721f43b6ed1bdeaee41a24f8b1966d94623d58",
   "sing_box_version": "1.14.1",
   "format_version": 2,
   "converter_sha256": "24c78d41dedb5f6a46ae99c6b20fe0ff5cf02fe9d19c14a081b60056abcc99e9",
@@ -34,11 +34,11 @@
       "srs_sha256": "096c134812ff0f53df669d439e822bc2c61326cd6b64662d2cf2875557478a60"
     },
     "gfw": {
-      "input_count": 4484,
-      "output_count": 4484,
-      "source_sha256": "845c6624adea5361f273c0331f89dda6665716d6a8f51ff1e4386716c753ecf7",
-      "json_sha256": "4adebc83454f0957d798b7eb43d7090b87bc113084673ed66e705dbb2c267730",
-      "srs_sha256": "b17b338ffbe72cb0fbcf2f0a8490ac8462b7601b37ed29698a5285eff5a11dc7"
+      "input_count": 4487,
+      "output_count": 4487,
+      "source_sha256": "db6be3a4bda3023992b9d89864f826551716919026071a0a6710f83997ec97f9",
+      "json_sha256": "a59b015d2d70f8951f2756f991ab2df423660f60183f04549227d7cfa5d13d0a",
+      "srs_sha256": "4b91b70253dbd9de5a819f0482514dcfec60c2d30cd355a1818882073e35402b"
     },
     "google": {
       "input_count": 112,
@@ -76,18 +76,18 @@
       "srs_sha256": "23951153c8d241d6636b192e835f6c2c01d9cddcfd12448134a52df82a60607b"
     },
     "proxy": {
-      "input_count": 27294,
-      "output_count": 27294,
-      "source_sha256": "3693bf3159d4955ea0798ab50c62b7cb05de7df04cd774070610744872c69fe9",
-      "json_sha256": "9be371c4db668524ff7c93e1cac0767748271713883b9f0f78c2bb6c3e7ff8c7",
-      "srs_sha256": "e4dbbdab5c3e62d91c165a8216340627c9b326ad470521af78e7979a333284eb"
+      "input_count": 27305,
+      "output_count": 27305,
+      "source_sha256": "75b4066e0269e00163d6ce1358cd0d6d205d643758b8fb899c60a90ee239e5ac",
+      "json_sha256": "19b4fc0f92353eb550a9b7b4fa4b2e126fc0fcbb6028138e433043ac419f223b",
+      "srs_sha256": "e9b34763c9648f08bf0489269a071584ee380f62813794702074cb00469a92da"
     },
     "reject": {
-      "input_count": 208460,
-      "output_count": 208460,
-      "source_sha256": "142532c58afdfe9d2ec33afb7199cdb222c5b14aa9a893242c1981f03f544e21",
-      "json_sha256": "5997c65d723dfe2b6826e8c7e1ea26e657703f7c0a7402de970be862bd4f4817",
-      "srs_sha256": "42ae7f42cba073c21c76781eff74e58db6f39a1ebad7bb792d7051be519e61b8"
+      "input_count": 209169,
+      "output_count": 209169,
+      "source_sha256": "98f446c1cf4a64c5dcfc45d8c341b958aed2a3ead22a38cb8eaabe6df96ac752",
+      "json_sha256": "0b055dd9d555872e13b431c1e59a66a101911271b438e7d36b39037c6a64ff1e",
+      "srs_sha256": "45f64fca282337f253961474f2e58f092f81c1b1f772f45137b30c8291638f90"
     },
     "telegramcidr": {
       "input_count": 12,
