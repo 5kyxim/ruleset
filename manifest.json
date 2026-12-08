@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/Loyalsoldier/clash-rules",
-  "upstream_commit": "af5dd6a1037e94cf4c2866061f7925d7801bcc5a",
+  "upstream_commit": "e40fa050b6f6759b9ab620cd9f1358700fb89d48",
   "sing_box_version": "1.14.1",
   "format_version": 2,
   "converter_sha256": "24c78d41dedb5f6a46ae99c6b20fe0ff5cf02fe9d19c14a081b60056abcc99e9",
@@ -83,11 +83,11 @@
       "srs_sha256": "e9b34763c9648f08bf0489269a071584ee380f62813794702074cb00469a92da"
     },
     "reject": {
-      "input_count": 209513,
-      "output_count": 209513,
-      "source_sha256": "ebd86ec0f838f67a8cd57bab9ffe5eb4937ea5d9d4321e90d840f19b10cd27e3",
-      "json_sha256": "24d26c9bc7531f926f87d6e0a715eefad5ec025c595b0294ad03381f3d2beb04",
-      "srs_sha256": "8642fb06eb732772e8ecc836c44410b0d27ff209695f5a52ec41c67a3c44be15"
+      "input_count": 210950,
+      "output_count": 210950,
+      "source_sha256": "0aa4dd064f7d9750e463e36d75a4b6d518a8762029f67abe85b47e531a3e2af1",
+      "json_sha256": "ed692c1233ef82c69aa7c22ea6e412072abe6d4713cc552d571a50e10fba12e6",
+      "srs_sha256": "f90f3d4bb1a5c0595d7a69c8074a236a8fa5a613f292ea73b1d2835d69bb0781"
     },
     "telegramcidr": {
       "input_count": 12,
