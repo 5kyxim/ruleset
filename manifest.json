@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/Loyalsoldier/clash-rules",
-  "upstream_commit": "770b1f9a5fb1ca27f35d6e4b62a08f7cdde0b2b7",
+  "upstream_commit": "cfca662055d4d32e5ad04ab58b3a2dbf8df0828f",
   "sing_box_version": "1.14.1",
   "format_version": 2,
   "converter_sha256": "24c78d41dedb5f6a46ae99c6b20fe0ff5cf02fe9d19c14a081b60056abcc99e9",
@@ -20,25 +20,25 @@
       "srs_sha256": "773b6e748657829e8d5fcb5d952960fba44d6d597b32ebcc0f4fc73e0c646799"
     },
     "cncidr": {
-      "input_count": 5424,
-      "output_count": 5424,
-      "source_sha256": "029cbefb390cbca615002b85c797e7ac61cae3753448be07a1cc41a49664c045",
-      "json_sha256": "8ddf801eb920ffc056f77c2d5d799a47c18ad40fba3251dc3014cab1f51bad29",
-      "srs_sha256": "0b86ac30b8d9aa625665317b6e04b3e634f0cd00a90c9ce2faa07d06877ec580"
+      "input_count": 5431,
+      "output_count": 5431,
+      "source_sha256": "6994927dd18926b9be29b2f42f4952f748e42686d9a546909acc41a89278fb31",
+      "json_sha256": "d004d128db783410a8c70f263c72e031428297450bc42b7f8c78d5d86d8f0c4b",
+      "srs_sha256": "bc87477b2bff54b601ece2689569d266bdcec15e27794169c3d758343784565b"
     },
     "direct": {
-      "input_count": 108732,
-      "output_count": 108675,
-      "source_sha256": "536327221078c3d9dcbf8b8394494d9da33f5de51467606fb2fb26fcf85beb63",
-      "json_sha256": "097d4912cdb88de18ac9ed671beaf596fc186444667c9851150bc9db9bb7a3f6",
-      "srs_sha256": "2507589e1d6e05a44644ac2f32d805cb8abb20a365bb0aa838698d8c44cbab49"
+      "input_count": 108681,
+      "output_count": 108624,
+      "source_sha256": "dd50de96a4a50f92ff448b9fad4405334457f60048f9202419a4b1c36ca17255",
+      "json_sha256": "10a851f8ecad52c2d97d5bca7734d7de4efc7364a39f7dc3a86bab990b5336c9",
+      "srs_sha256": "9c567537bb522cf54f49333dced88225aa90f280a988688e8db59c001fb02a4f"
     },
     "gfw": {
-      "input_count": 4487,
-      "output_count": 4487,
-      "source_sha256": "db6be3a4bda3023992b9d89864f826551716919026071a0a6710f83997ec97f9",
-      "json_sha256": "a59b015d2d70f8951f2756f991ab2df423660f60183f04549227d7cfa5d13d0a",
-      "srs_sha256": "4b91b70253dbd9de5a819f0482514dcfec60c2d30cd355a1818882073e35402b"
+      "input_count": 4489,
+      "output_count": 4489,
+      "source_sha256": "1b96082b7eb7349c578f1e5061d567b6b0aa3d32e61b3bb1a1890d37c6a65d5b",
+      "json_sha256": "48faf997f89d351eefa9b27245d449dfffeb7f015d0939896affa2d734494c50",
+      "srs_sha256": "0f9d53b6bfa78566c9b2f1d4e2dcc30ee5acdc8f39d98bb7eecf8db0ab10f4cb"
     },
     "google": {
       "input_count": 112,
@@ -76,18 +76,18 @@
       "srs_sha256": "23951153c8d241d6636b192e835f6c2c01d9cddcfd12448134a52df82a60607b"
     },
     "proxy": {
-      "input_count": 27304,
-      "output_count": 27304,
-      "source_sha256": "f278df808a428c27532461853973a1e303bb42eb084f235c1df47e04b81069b1",
-      "json_sha256": "1c17c5ad5e82c893c2db5518f902c1e2e87c09965707695c167fec1de8dbf63e",
-      "srs_sha256": "8ced7606a56466d8c36fb6850798d7c4a5c77c3485ab015d0fecca20eea8322e"
+      "input_count": 27305,
+      "output_count": 27305,
+      "source_sha256": "efaf1cf0e469510f6c19a4c890e175137e88af8a27bad9175b3466ccc4f2d9fe",
+      "json_sha256": "8486f7c1d51c68ac09cd783729e5c552614806f0e80d60203dc53d856bbe0098",
+      "srs_sha256": "67424f29519d71b95e3cd0778a05043eb10dd54e9210c8be6be45c028c9fa2c9"
     },
     "reject": {
-      "input_count": 212101,
-      "output_count": 212101,
-      "source_sha256": "60079b7f838fc9238bc3d64228d842636c8c0f6186169701c7258c8218ab1214",
-      "json_sha256": "7ebefc13db6f2f8a7ebf3094076f1bc44efa329aafbf1e7bf6d06d80399a2124",
-      "srs_sha256": "307873ca79a4eca42ec377c53174c118ac0d8e9d88a7485422ffba599166c759"
+      "input_count": 212490,
+      "output_count": 212490,
+      "source_sha256": "a1ccd2d1bd7477ff39893cd68dd5e27bf85afc9677c11b9f74ec907a203a40c4",
+      "json_sha256": "25107637b99956679a6be2f91fda044dc5a41ad99561a3d2eccce6d443229d04",
+      "srs_sha256": "07c4c7d9d3ac741211dff0822bad2b15dedb7da28b974fb50255e6623ca97ea9"
     },
     "telegramcidr": {
       "input_count": 12,
