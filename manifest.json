@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/Loyalsoldier/clash-rules",
-  "upstream_commit": "217ecb225239925e6e731c638841bb1dcabac8cd",
+  "upstream_commit": "1feb568f137194b1ed4924f00500e5b5025b48f1",
   "sing_box_version": "1.14.1",
   "format_version": 2,
   "converter_sha256": "24c78d41dedb5f6a46ae99c6b20fe0ff5cf02fe9d19c14a081b60056abcc99e9",
@@ -27,11 +27,11 @@
       "srs_sha256": "bc87477b2bff54b601ece2689569d266bdcec15e27794169c3d758343784565b"
     },
     "direct": {
-      "input_count": 108645,
-      "output_count": 108588,
-      "source_sha256": "e58661d8bd071c74eb6029e8a7d1d231779c0cc492f118e4e6b7e1ac950e559b",
-      "json_sha256": "b274acd62498b86378444c8659bfc4e385a6cfc8baa37af5d5e316622a7b6d6f",
-      "srs_sha256": "919f1c202c2ffabff380e8d3187fd97cb23b8b1d53e57c63aa89327d2a09f060"
+      "input_count": 108607,
+      "output_count": 108550,
+      "source_sha256": "f1690b61ad8631b0ed41d98e42d421fef9df887bb22bc71b1f44b27edd7b5810",
+      "json_sha256": "9a010567eb52aeb127ce747787c95748f8722dc8edbbbeab3eb4d68dc60daf4e",
+      "srs_sha256": "5d6d2d724abfd05ca8071e8eb662141a5b60fb9f4702b5de9b38bd3c5745b0ee"
     },
     "gfw": {
       "input_count": 4489,
@@ -83,11 +83,11 @@
       "srs_sha256": "a0b7fc4251a33e8cdb48c6b240d35a6a86b0361f8a92b26c53399cbeb1cadfd9"
     },
     "reject": {
-      "input_count": 212797,
-      "output_count": 212797,
-      "source_sha256": "a430e74655edbd9c1dda192a5cf4ec625b6afe6df0f1b8ebe3525f0c857b06e7",
-      "json_sha256": "d33aff8bd5ff8ded29d58536350ee391769625f4600d7e0e60c62a551df4470a",
-      "srs_sha256": "a9f2b7637adde446910f3796c6f48fe99abfee3c21769f10683ddae380be0894"
+      "input_count": 213157,
+      "output_count": 213157,
+      "source_sha256": "4dffee2a5bb0e48d2cc94cbb82d14d1391205fd38f8cbd9474f920d6bd61b9f6",
+      "json_sha256": "62d707c92b3020586de6a7ae128823baef930e819bc48f2d11bdee9ae29368c7",
+      "srs_sha256": "54167e32c04064732849132c3e6a4e408d88a1d8f1dd607459e91c5c4098df33"
     },
     "telegramcidr": {
       "input_count": 12,
