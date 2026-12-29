@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/Loyalsoldier/clash-rules",
-  "upstream_commit": "c51f513e1bd740d35d3d14bb569e04a774bbc614",
+  "upstream_commit": "14a06f47d027aa97cf607fd0bb60642b71d372ee",
   "sing_box_version": "1.14.1",
   "format_version": 2,
   "converter_sha256": "24c78d41dedb5f6a46ae99c6b20fe0ff5cf02fe9d19c14a081b60056abcc99e9",
@@ -8,7 +8,7 @@
     "apple": {
       "input_count": 165,
       "output_count": 165,
-      "source_sha256": "a47d516880dcf65f51d3b40e6a71c33253e0774bdc4a7ec0a0d0a09a4dd522a2",
+      "source_sha256": "37ef6f3a097787c0d4aa4f357be2fa360e13fc35b2b8f5dd5607a73160739f0f",
       "json_sha256": "dd4528c73e4c2e61153a61fdda948f3748a8aedce50211b051293c608a3336da",
       "srs_sha256": "c9f6f4bb4a2777a52bdfb7ba1de061f2f607dde628e48b6ceed938114c227ebd"
     },
@@ -22,84 +22,84 @@
     "cncidr": {
       "input_count": 5404,
       "output_count": 5404,
-      "source_sha256": "451959d162a6f79486b8290a5f8b21a9a257f8c168e6282505b70aaeb9e5f00f",
+      "source_sha256": "eddef7d5417f8cbd08e1fce4845f90c1d5e8e40e402d616af452be410590cad9",
       "json_sha256": "5a5fa2f366f82cd6040361ebcabea62588bdc0d1a4337968df203446fa6972f3",
       "srs_sha256": "f9e5e9a56ec340d6385985be8cccebd19bf9c2d6e1463feaedddbb64e5a47657"
     },
     "direct": {
-      "input_count": 108094,
-      "output_count": 108037,
-      "source_sha256": "d35d24df5312bd7390976f4e63098ac1579366f722eb914cff41d33b85964829",
-      "json_sha256": "cbbfa94983175d9df22c3f0da899deb1534aa7b6ef01f5e93860064255a0f52b",
-      "srs_sha256": "9eaba5f6fbe220b1b5e2f29281596663299ad88615dd686f104003d9dc0e2558"
+      "input_count": 108591,
+      "output_count": 108493,
+      "source_sha256": "c314679e3de7af31f5468c5cdcda60fa83376cfacf135845a130e941ce819c29",
+      "json_sha256": "e8a9388adbab6334c9d817108f4c4e555cd8fa4989e5bf6d17a918553838b1fd",
+      "srs_sha256": "64a5b1f507ed8b4e9cbe2ec27cd9c1dbde6e2345188bba1810e904e7e4b96946"
     },
     "gfw": {
       "input_count": 4537,
       "output_count": 4537,
-      "source_sha256": "888f63ea53b6fc36ee8157bfe6013179c0bab1dd05c8b86fa98d2c4d9326ff0d",
+      "source_sha256": "47169d3daf62da1f4523d0ae1ad24245849915a461d9780c090ac83eadc9223e",
       "json_sha256": "9c24a1d1f78568978d7fcde592f3107556926bf2ba63ed8a488241f9f8a56383",
       "srs_sha256": "2147962b37de756f17dfb9dc3116a7ec5694e5c17cf4c4ec01eefbe13fd2433a"
     },
     "google": {
       "input_count": 112,
       "output_count": 112,
-      "source_sha256": "21a04f287800943b3fdfdef1f843173086171d9a0b5c9c33c3f73e1ec77d4c9e",
+      "source_sha256": "797233099a0730b9e43b6f784bbb8d5f8f271a3049f54d35b72be4d83b1dd070",
       "json_sha256": "7dde93da1be327ca141df50d9d5f01845217cd944f2fa5abd24b544190181db2",
       "srs_sha256": "bea1ede6f0b740740a31ecaa71130bb1401e05e8631907d9741c832feb428b7b"
     },
     "greatfire": {
       "input_count": 12,
       "output_count": 12,
-      "source_sha256": "8c508399c2ebdc3c2259cf52ac85302e555213701b6909d3fcb934fec2d4ba9a",
+      "source_sha256": "b0805e66eb91a74ade046609ca7d5ed857ea1e72cb33f7750b33e5fcda548b63",
       "json_sha256": "f54b8ee2c48b0ed2e97f38bf9b3b25033d6d33bbdeeaaa2d5b77b206c9664ee4",
       "srs_sha256": "98478b0a8245b137e92e5218eabf0da2f99d8f51c1699edfe97524219e986149"
     },
     "icloud": {
       "input_count": 53,
       "output_count": 53,
-      "source_sha256": "6e24a2e384bf6f3d4b075d5e91095b3e1a4c6e526c64fb8b8a73c4a31e89b856",
+      "source_sha256": "558acd61c09cd088e5e3808041d324f7e09bdb63feebd823b6819fd004d4066b",
       "json_sha256": "721576b21dea66d533c4eb9932cdcac62a4f2ddcbe0d736b1d9d762f9e21d3c3",
       "srs_sha256": "b6bb890ea755157ae502ef1a57db3fbd5a2c9241e16b32ac79620dd92e8db98b"
     },
     "lancidr": {
       "input_count": 28,
       "output_count": 28,
-      "source_sha256": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
+      "source_sha256": "632b1022de09ee4829bdb3271a3d843c913b844e90596376669124d0cdbad55a",
       "json_sha256": "989c8d8f53e17287ab2bdb1d40ee46de0d8087c47b3e71c8696a593656be213c",
       "srs_sha256": "1d58c04f581fcdd678549e6ed1ae21519637cc31818d11a0de1eb7a4eaf0444e"
     },
     "private": {
       "input_count": 132,
       "output_count": 132,
-      "source_sha256": "f20b46983ebd1e1db63a4ee8296cfda07dcfb1cedb63517396c385c960fff7ac",
+      "source_sha256": "cf90beec68da49318d2c94b5ccf1cc68b12dad979cc0bbec3ba5afb0b16ebd3a",
       "json_sha256": "c094406848595d27fde0d524ca33817883ca1c206972e583a21e60f5c6bda412",
       "srs_sha256": "23951153c8d241d6636b192e835f6c2c01d9cddcfd12448134a52df82a60607b"
     },
     "proxy": {
-      "input_count": 26944,
-      "output_count": 26944,
-      "source_sha256": "c62c91fff9614eee1a326edc4d5513c2fd75ee4dce2d8b4b2423705625a73821",
-      "json_sha256": "b610273d6d2fc190df3e41ebc42f6b4820097d50e0da73fb6bda851306abc189",
-      "srs_sha256": "8ca860317752aacd89b527a7b3cee99f21c9d73b99712dda6556ac7c71dd677c"
+      "input_count": 27088,
+      "output_count": 27050,
+      "source_sha256": "6287d4e72d95bc8f72ba829dfd8ca65cec5c7b7fe6391f1830a1e3869059d4a5",
+      "json_sha256": "e4595dcec62a8e3234e83276748144b501ae3a8647b72b78d2ba1c3f57fc3b04",
+      "srs_sha256": "250bf6f2e257d7560b58fe1853fc68cf84bc903503420b391494b2899cccc3c6"
     },
     "reject": {
-      "input_count": 218275,
-      "output_count": 218275,
-      "source_sha256": "7743d2a15465bf58c90d78ceebbcdf11a26ac7b4b519ba143ef333b091a36b7c",
-      "json_sha256": "179f6ea1d8826e9bb6b7d83e4793dffa9c4529b1b55ba9943135adbf8e909de0",
-      "srs_sha256": "019246e3abd21300f2e562abf668021ae39cd455f99aea7cdc2bec533d1cb124"
+      "input_count": 221764,
+      "output_count": 221764,
+      "source_sha256": "6c193bf5bcab8139a2df2f9c74c4ac61fc72ecfd26eb39a87dd3c92b3f641213",
+      "json_sha256": "543a521bd4180c3deb3527bd47227e98245d1ffb7e3f198dc1ed6bc64973822b",
+      "srs_sha256": "c6e2f8fdc77951c0553bfdf9849f1304b118de2734710cefc7b2807a9d0909e7"
     },
     "telegramcidr": {
       "input_count": 12,
       "output_count": 12,
-      "source_sha256": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0",
+      "source_sha256": "4672b9e1e3eb181c453c4d391b54acebd34a2818ec64befc76c0d7e7283693c0",
       "json_sha256": "b9296e6fd32dd5413060eed97f382307e10587f590f261240bfc1a246a88c955",
       "srs_sha256": "c5ae208004b0752baee307348ef820b9fe9e8aa3a14556f54af68791b6d4030b"
     },
     "tld-not-cn": {
       "input_count": 817,
       "output_count": 817,
-      "source_sha256": "7179c9403d24d2cd597e8046f90b9a21e0c7bd3d49e36465f12fb4c903fbf341",
+      "source_sha256": "16e873a2aeb009d3ca9eca2cf0f0e69dcf2b226285f1ca281b9956dcb651c93e",
       "json_sha256": "f8c8a2bc21a18f2fbee265a043352f658bd712c1363ed70c48115326e5955115",
       "srs_sha256": "0c1f8932cfc02e32c33ef8e188233d9e9b3fee6a44d3f1ccd3d4cf5dc629dc89"
     }
